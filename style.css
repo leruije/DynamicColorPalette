@@ -1,0 +1,111 @@
+:root {
+  --base-color: #00ffae;
+  /* --base-color: #6b46c1; */
+  --color: rgb(0, 255, 174);
+
+  /* Opacity variations */
+  --color-10: rgb(from var(--color) r g b / 0.1);
+  --color-20: rgb(from var(--color) r g b / 0.2);
+  --color-50: rgb(from var(--color) r g b / 0.5);
+
+  /* Lightness scale */
+  --color-100: hsl(from var(--color) h s 90%);
+  --color-200: hsl(from var(--color) h s 80%);
+  --color-300: hsl(from var(--color) h s 70%);
+  --color-400: hsl(from var(--color) h s 60%);
+  --color-500: var(--color); /* Base */
+  --color-600: hsl(from var(--color) h s 40%);
+  --color-700: hsl(from var(--color) h s 30%);
+  --color-800: hsl(from var(--color) h s 20%);
+  --color-900: hsl(from var(--color) h s 10%);
+
+  --complementary: hsl(from var(--color) calc(h + 180) s l);
+  --triadic-1: hsl(from var(--color) calc(h + 120) s l);
+  --triadic-2: hsl(from var(--color) calc(h - 120) s l);
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+footer {
+  margin-top: 2rem;
+}
+/* */
+#container {
+  display: flex;
+  width: 50vw;
+  height: 20vh;
+  box-sizing: border-box;
+}
+.item {
+  flex: 1;
+  margin: 20px;
+}
+#one {
+  background-color: hsl(from var(--color) h s calc(l + 20));
+}
+#two {
+  background-color: var(--color);
+}
+#three {
+  background-color: hsl(from var(--color) h s calc(l - 20));
+}
+#complementary {
+  background-color: var(--complementary);
+}
+#triadic-1 {
+  background-color: var(--triadic-1);
+}
+#triadic-2 {
+  background-color: var(--triadic-2);
+}
+
+/* Use @supports to add in support for old syntax that requires % units to
+   be specified in lightness calculations */
+/* @supports (color: hsl(from red h s calc(l - 20%))) {
+ } */
+
+/* */
+.button {
+  width: 5rem;
+  height: 5rem;
+}
+.color {
+  background-color: var(--color);
+}
+.color-10 {
+  background-color: var(--color-10);
+}
+.color-20 {
+  background-color: var(--color-20);
+}
+.color-30 {
+  background-color: var(--color-30);
+}
+.color-100 {
+  background-color: var(--color-100);
+}
+.color-200 {
+  background-color: var(--color-200);
+}
+.color-300 {
+  background-color: var(--color-300);
+}
+.color-400 {
+  background-color: var(--color-400);
+}
+.color-500 {
+  background-color: var(--color-500);
+}
+.color-600 {
+  background-color: var(--color-600);
+}
+.color-700 {
+  background-color: var(--color-700);
+}
+.color-800 {
+  background-color: var(--color-800);
+}
+.color-900 {
+  background-color: var(--color-900);
+}
