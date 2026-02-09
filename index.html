@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+    <title>Dynamic theme switcher</title>
+  </head>
+  <body>
+    <main>
+      <h1>Building a color palette</h1>
+      <article id="container">
+        <div class="item" id="one">brand color lighter</div>
+        <div class="item" id="two">brand color</div>
+        <div class="item" id="three">brand color darker</div>
+        <div class="item" id="complementary">complementary</div>
+        <div class="item" id="triadic-1">triadic 1</div>
+        <div class="item" id="triadic-2">triadic 2</div>
+      </article>
+      <article>
+        <h3>Opacity variations</h3>
+        <button class="button color">color</button>
+        <button class="button color-10">opacity 0.1</button>
+        <button class="button color-20">opacity 0.2</button>
+        <button class="button color-30">opacity 0.5</button>
+      </article>
+      <article>
+        <h3>Lightness scale</h3>
+        <button class="button color">color</button>
+        <button class="button color-100">color-100</button>
+        <button class="button color-200">color-200</button>
+        <button class="button color-300">color-300</button>
+        <button class="button color-400">color-400</button>
+        <button class="button color-500">color-500</button>
+        <button class="button color-600">color-600</button>
+        <button class="button color-700">color-700</button>
+        <button class="button color-800">color-800</button>
+        <button class="button color-900">color-900</button>
+      </article>
+    </main>
+    <footer>
+      <input type="color" id="theme-picker" value="#00ffae" />
+      <span id="output"></span>
+    </footer>
+  </body>
+</html>
